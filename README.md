@@ -107,3 +107,7 @@ The output is.
 
 **Why?**
 See the ethics statements.
+
+## License
+
+[MIT](LICENSE). The software is provided "as is", which in this case is a warning.
